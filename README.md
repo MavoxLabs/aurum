@@ -16,7 +16,7 @@ Tested so far: Counter-Strike 2. Other Steam games may not start yet; they are a
 2. **Install Steam.** On the Steam tab of the app, click Install. You do this once.
 3. **Play.** The Steam window opens. Sign in with your own account, download the game in Steam and click Play.
 
-One Mavox Labs account and one subscription cover Aurum and [Ferrum](https://github.com/Mybono/ferrum), the other Mavox Labs launcher. The free 72-hour demo works in either app.
+One Mavox Labs account and one subscription cover Aurum and [Ferrum](https://github.com/MavoxLabs/ferrum), the other Mavox Labs launcher. The free 72-hour demo works in either app.
 
 ## System requirements
 
@@ -38,7 +38,7 @@ Intel Macs are not supported.
 spctl -a -vv /Applications/Aurum.app
 ```
 
-- This repository holds the installer of the current release under [Releases](https://github.com/Mybono/aurum/releases) and nothing else: the app is closed source.
+- This repository holds the installer of the current release under [Releases](https://github.com/MavoxLabs/aurum/releases) and nothing else: the app is closed source.
 
 ## Questions and answers
 
