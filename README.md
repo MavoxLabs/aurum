@@ -13,7 +13,7 @@ Aurum runs the Windows version of a Steam game on a MacBook, iMac or Mac mini wi
 
 Tested so far: Counter-Strike 2. Other Steam games may not start yet; they are added as they are tested.
 
-[**Download**](https://mavox-labs.com/aurum/account) · [Website](https://mavox-labs.com/aurum/)
+[**Download**](https://mavox-labs.com/aurum/account) · [Website](https://mavox-labs.com/aurum/) · [Telegram](https://t.me/aurum_steam)
 
 ## How it works
 
