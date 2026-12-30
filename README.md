@@ -4,11 +4,16 @@
 [![macOS 14.6+](https://img.shields.io/badge/macOS-14.6%2B-blue?logo=apple&logoColor=white)](https://mavox-labs.com/aurum/)
 [![Signed with Developer ID and notarized by Apple](https://img.shields.io/badge/Apple-signed%20and%20notarized-brightgreen?logo=apple&logoColor=white)](https://mavox-labs.com/aurum/)
 
+[![CS2 on Mac](https://img.shields.io/badge/CS2-on%20Mac-c9a227)](https://mavox-labs.com/aurum/)
+[![Counter-Strike 2 on MacBook](https://img.shields.io/badge/Counter--Strike%202-on%20MacBook-c9a227)](https://mavox-labs.com/aurum/)
+[![Steam games on Mac](https://img.shields.io/badge/Steam%20games-on%20Mac-c9a227)](https://mavox-labs.com/aurum/)
+[![Windows games on Mac without Windows](https://img.shields.io/badge/Windows%20games%20on%20Mac-no%20Windows%20needed-c9a227)](https://mavox-labs.com/aurum/)
+
 Aurum runs the Windows version of a Steam game on a MacBook, iMac or Mac mini with Apple Silicon (M1 and newer). It needs no virtual machine, no Windows license and no manual setup. You sign in to Steam with your own account, and the game stays in your library.
 
 Tested so far: Counter-Strike 2. Other Steam games may not start yet; they are added as they are tested.
 
-[**Download**](https://mavox-labs.com/aurum/account) · [Website](https://mavox-labs.com/aurum/) · [Русский](https://mavox-labs.com/aurum/ru/)
+[**Download**](https://mavox-labs.com/aurum/account) · [Website](https://mavox-labs.com/aurum/)
 
 ## How it works
 
